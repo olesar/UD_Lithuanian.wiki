@@ -3,6 +3,8 @@
 
 2. Under development 
 * Вайжгантас, несколько рассказов (copyright-free)
+* [Alksnis-UD 2.4](https://github.com/UniversalDependencies/UD_Lithuanian-ALKSNIS/tree/dev), converted by @zeman
+  * Source Alksnis [v 2.2](http://hdl.handle.net/20.500.11821/20)
 
 3. Future development
 Типы текстов: 
