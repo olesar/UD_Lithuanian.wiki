@@ -5,7 +5,7 @@
 
 #### Lithuanian: DLKT-MulText-East to to UD 2.0 conversion table 
 
-Created: 06 Jan 2019
+Created: 06 Jan 2019   Based on: http://corpus.vdu.lt/en/morph
 
 ## Parts of speech (UPOS)
 
