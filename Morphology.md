@@ -1,6 +1,7 @@
 ### Morphology
 
-* [tekstynas to UD](https://github.com/olesar/UD_Lithuanian/wiki/Morphology-tekstynas)
+* [tekstynas to UD](https://github.com/olesar/UD_Lithuanian/wiki/Morphology-tekstynas) 
+* [mapping in Interset](https://universaldependencies.org/tagset-conversion/lt-multext-uposf.html) by @zeman
 
 #### Lithuanian: DLKT-MulText-East to to UD 2.0 conversion table 
 
