@@ -1,7 +1,7 @@
 * [Home](https://github.com/olesar/UD_Lithuanian/wiki/Home)
 * [Roadmap](https://github.com/olesar/UD_Lithuanian/wiki/Roadmap)
 * [Texts](https://github.com/olesar/UD_Lithuanian/wiki/Texts)
-* [Annotation]()
+* [Annotation](https://github.com/olesar/UD_Lithuanian/wiki/Annotation)
   * [Tokenization](https://github.com/olesar/UD_Lithuanian/wiki/Tokenization)
   * [Morphology](https://github.com/olesar/UD_Lithuanian/wiki/Morphology)
   * [Dependency relations](https://github.com/olesar/UD_Lithuanian/wiki/MWE-list)
